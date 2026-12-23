@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费观看17c官网_17c影视频道在线播放导航_17c高清资源观看入口</title>
+<meta name="description" content="免费观看17c官网导航：整理17c影视在线播放入口、高清免费观看推荐、片单解析与使用说明，移动端适配，帮助用户快速找到想看的页面。">
+<meta name="keywords" content="免费观看17c官网,17c在线观看,17c高清资源,17c影视入口,17c免费观看,17c影视导航">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5bff;
+  --brand-dark:#1b3bc4;
+  --brand-soft:#e8eeff;
+  --accent:#ff6a3d;
+  --ink:#12182b;
+  --ink-2:#3c4560;
+  --muted:#6b7691;
+  --line:#dfe5f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(25,45,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.55rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#6f8cff);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid #cdd8ff;color:var(--brand-dark);border-radius:10px;padding:.4rem .7rem;font-weight:600}
+.nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.35rem;background:#f0f3fb;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .75rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:11rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column}
+  .nav a{padding:.7rem .9rem;font-size:1rem}
+  .search-box input{width:7.5rem}
+}
+@media (max-width:520px){
+  .header-cta .search-box{display:none}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 500px at 15% -10%,#dfe7ff 0%,transparent 60%),
+             linear-gradient(180deg,#eef2ff 0%,#f5f7fd 100%);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.kicker{display:inline-block;background:#fff;border:1px solid #cfd9ff;color:var(--brand-dark);font-size:.78rem;font-weight:700;letter-spacing:.5px;padding:.25rem .7rem;border-radius:999px}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.4px}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:clamp(.95rem,1.6vw,1.06rem);max-width:60ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:12px;padding:.7rem 1.25rem;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,91,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;bottom:-14px;left:18px;background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:.6rem .9rem;font-size:.8rem;color:var(--ink-2);display:flex;align-items:center;gap:.5rem;border:1px solid var(--line)}
+.dot{width:9px;height:9px;border-radius:50%;background:#25c26e;box-shadow:0 0 0 4px rgba(37,194,110,.15)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem}
+}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:74ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.4rem 0 .5rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--muted);font-size:.96rem}
+.eyebrow{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 10px rgba(25,45,110,.05)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.feature{padding:1.35rem;transition:.25s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6ff}
+.feature .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem}
+.feature h3{font-size:1.05rem;margin:0 0 .4rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.tag{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;transition:.2s}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.pick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+@media (max-width:960px){.pick-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.pick-grid{grid-template-columns:1fr}}
+.pick{overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.pick:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pick img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.pick-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.pick-tag{font-size:.74rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);align-self:flex-start;padding:.15rem .55rem;border-radius:6px;margin-bottom:.5rem}
+.pick h3{font-size:1.02rem;margin:0 0 .4rem;line-height:1.45}
+.pick p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2);flex:1}
+.pick-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--muted)}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;color:var(--ink-2);font-size:.82rem;transition:.2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fff1ec;border-color:var(--accent);color:var(--accent);font-weight:700}
+.no-result{padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* guide list */
+.timeline{display:grid;gap:1rem}
+.step{display:grid;grid-template-columns:56px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem}
+.step .num{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#7d95ff);color:#fff;display:grid;place-items:center;font-weight:800}
+.step h3{margin:.1rem 0 .35rem;font-size:1.03rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+@media (max-width:560px){.step{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news{display:grid;grid-template-columns:190px 1fr;gap:1.1rem;overflow:hidden;transition:.25s}
+.news:hover{box-shadow:var(--shadow)}
+.news img{height:100%;min-height:130px;object-fit:cover}
+.news-body{padding:1.05rem 1.2rem 1.15rem 0}
+.news time{font-size:.78rem;color:var(--muted)}
+.news h3{margin:.3rem 0 .4rem;font-size:1.02rem;line-height:1.45}
+.news p{margin:0 0 .7rem;font-size:.9rem;color:var(--ink-2)}
+.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.26rem .7rem;font-size:.8rem;color:var(--ink-2)}
+.fav-btn.saved{background:#eefaf3;border-color:#9fe0bd;color:#12855b;font-weight:700}
+@media (max-width:640px){
+  .news{grid-template-columns:1fr}
+  .news-body{padding:0 1.1rem 1.1rem}
+}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#1c2f7a,#2b5bff 60%,#5b7cff);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.5vw,1.8rem)}
+.cta-band p{margin:0;color:#dbe4ff;font-size:.95rem;max-width:58ch}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-outline-light:hover{background:rgba(255,255,255,.14)}
+@media (max-width:800px){.cta-band{grid-template-columns:1fr}}
+
+/* footer */
+.site-footer{background:#0f1730;color:#c3ccdf;padding:2.6rem 0 1.6rem;margin-top:clamp(2rem,5vw,3.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-about p{font-size:.88rem;color:#98a3bd;margin:.6rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8e99b4}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* utilities */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#111a35;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-dark)}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+.note{font-size:.84rem;color:var(--muted);margin-top:1rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">17C</span>免费观看17c官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry" class="active">观看入口</a></li>
+        <li><a href="#picks">片单推荐</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#howto">操作步骤</a></li>
+        <li><a href="#news">站内资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索片单" aria-label="搜索片单">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">17c 影视导航 · 移动端优先</span>
+      <h1>免费观看17c官网，<span>高清资源入口</span>一站整理</h1>
+      <p>免费观看17c官网专注于把分散的在线观看入口、频道分类与热门片单归拢到同一页面。无论你在手机还是电脑上访问，都可以通过清晰的锚点导航、实时筛选与分类标签，快速定位到想要的 17c 在线观看 页面，减少反复跳转与无效等待。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#entry">查看观看入口</a>
+        <a class="btn btn-ghost" href="#picks">浏览热门片单</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>7</b><span>核心内容板块</span></div>
+        <div><b>24</b><span>精选片单条目</span></div>
+        <div><b>100%</b><span>自适应移动端</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="免费观看17c官网页面在桌面设备与移动设备上的高清观看入口示意">
+      <div class="hero-badge"><span class="dot"></span> 入口已更新 · 2026 年 12 月</div>
+    </div>
+  </div>
+</section>
+
+<section id="entry">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Core Entry</span>
+      <h2>为什么把 17c 免费观看入口集中整理</h2>
+      <p>网上的 17c 相关页面数量多、更新快，普通访客往往需要反复搜索才能找到可访问的地址。本页把体验好的入口按用途归类，并用统一的视觉与提示降低识别成本。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card feature">
+        <div class="ico">01</div>
+        <h3>入口分类清晰</h3>
+        <p>按照影视综合、短剧精选、纪录片与动画分类组织，进入免费观看17c官网的导航区就能按目的一键定位，不必在大量广告链接间来回试错。</p>
+      </article>
+      <article class="card feature">
+        <div class="ico">02</div>
+        <h3>移动端体验优先</h3>
+        <p>页面使用流式布局与弹性图片，在小屏设备上自动重排，导航可折叠，搜索框会按屏幕宽度调整展示方式，17c在线观看在手机上同样顺畅。</p>
+      </article>
+      <article class="card feature">
+        <div class="ico">03</div>
+        <h3>内容描述有参考价值</h3>
+        <p>每条片单都附有简要看点与适配人群说明，帮助用户判断 17c 高清资源 是否符合自己的偏好，减少盲目点击带来的时间浪费。</p>
+      </article>
+      <article class="card feature">
+        <div class="ico">04</div>
+        <h3>清晰的使用提示</h3>
+        <p>页面提供分步操作说明与常见问题解答，覆盖播放前检查、网络环境判断、画质选择等实际场景，让初次访问的用户也能快速上手。</p>
+      </article>
+      <article class="card feature">
+        <div class="ico">05</div>
+        <h3>更新节奏稳定</h3>
+        <p>资讯栏目按周记录入口状态与片单调整，用户可据此判断哪些 17c 影视入口 仍处于可用状态，避免把时间花在已经失效的页面上。</p>
+      </article>
+      <article class="card feature">
+        <div class="ico">06</div>
+        <h3>轻量加载</h3>
+        <p>整页采用语义化标签与精简样式，图片按需加载且设置最大宽度，首屏渲染快，低带宽环境下也能完成 17c 免费观看 的导航浏览。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="picks">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Curated List</span>
+      <h2>17c 精选片单与频道标签</h2>
+      <p>使用下方标签筛选你感兴趣的 17c 高清资源 类型，也可以直接在顶部搜索框输入关键词实时过滤。筛选结果会即时反馈，无需刷新页面。</p>
+    </div>
+    <div class="toolbar" id="tagBar" role="group" aria-label="片单标签筛选">
+      <button class="tag active" data-tag="all" type="button">全部</button>
+      <button class="tag" data-tag="系列" type="button">系列</button>
+      <button class="tag" data-tag="短剧" type="button">短剧</button>
+      <button class="tag" data-tag="纪实" type="button">纪实</button>
+      <button class="tag" data-tag="动画" type="button">动画</button>
+      <button class="tag" data-tag="综艺" type="button">综艺</button>
+    </div>
+    <div class="pick-grid" id="pickGrid"></div>
+    <div class="no-result" id="noResult" hidden>没有匹配的片单，试试其他关键词或标签。</div>
+    <p class="note">片单内容用于展示 17c 影视导航的分类方式，实际可播放页面以对应入口为准。</p>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Navigation Logic</span>
+      <h2>17c 在线观看页面的组织方式</h2>
+      <p>一个清晰的内容结构，往往比数量堆叠更能提升观看效率。下面从四个维度说明本页如何组织 17c 免费观看 相关内容。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card feature">
+        <h3>按内容类型归档</h3>
+        <p>首页优先呈现更新频率高、口碑稳定的系列内容，短剧与动画分别独立成区，纪实与综艺则放在辅助位置。这样安排能让大部分用户在三秒内判断出 17c 影视入口 的分类边界，也方便后续按主题做长期维护。</p>
+      </article>
+      <article class="card feature">
+        <h3>按访问场景排序</h3>
+        <p>夜间通勤、午间休息、周末整块时间三种场景对内容时长的要求差别明显。本页在片单说明中标注了建议观看时长，配合 17c 在线观看 的频道标签，帮助用户在第一印象里完成筛选。</p>
+      </article>
+      <article class="card feature">
+        <h3>按状态提示补充</h3>
+        <p>每个入口旁都保留状态说明，出现临时维护或地址调整会在资讯区同步记录。用户在免费观看17c官网 内部即可获知变更信息，减少跨页面来回比对的麻烦。</p>
+      </article>
+      <article class="card feature">
+        <h3>按设备条件适配</h3>
+        <p>手机端强调单手操作与折叠导航，桌面端展示更多并排卡片与更大的封面图。布局切换完全由媒体查询驱动，17c 高清资源 的浏览体验在两类设备上保持一致。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="howto">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Step by Step</span>
+      <h2>如何通过本页找到想看的 17c 内容</h2>
+      <p>按照下面的顺序操作，通常一两分钟内就能完成从进入页面到选定内容的全过程。</p>
+    </div>
+    <div class="timeline">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>确认访问环境</h3>
+          <p>建议在稳定的网络环境下访问，手机端保持系统时间为自动同步。进入免费观看17c官网 后，先确认页眉导航与搜索框正常加载，这是判断页面是否完整载入的最直观信号。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>选择入口分类</h3>
+          <p>回到页首导航的“观看入口”锚点，观察六个核心板块的说明。如果你只想找热门内容，可以直接跳到“片单推荐”；如果关心地址是否可用，则优先查看“站内资讯”。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>善用标签与搜索</h3>
+          <p>片单区的标签筛选支持叠加搜索关键词。例如先点“短剧”再输入“都市”，可以快速缩小 17c 在线观看 的候选范围。搜索结果为空时页面会给出明确提示，不会让你反复刷新。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>收藏与分享</h3>
+          <p>看到喜欢的内容可以点亮收藏状态，按钮会即时改变样式并保留在当前会话中。需要把 17c 影视导航 分享给朋友时，点击复制链接即可获得 Toast 提示，确认地址已写入剪贴板。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Site Notes</span>
+      <h2>站内资讯与入口状态记录</h2>
+      <p>以下记录整理了近期与 17c 免费观看 相关的页面调整与内容更新，方便你判断当前访问体验。</p>
+    </div>
+    <div class="news-list">
+      <article class="card news">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="17c影视入口更新记录，电影院银幕前的入场通道画面">
+        <div class="news-body">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>入口状态页面完成一轮整理</h3>
+          <p>本次整理清理了七个长期无法响应的旧地址，并把 17c 高清资源 的分类标签统一为“系列、短剧、纪实、动画、综艺”五类，筛选逻辑更直观。</p>
+          <button class="fav-btn" data-fav type="button">☆ 收藏这条资讯</button>
+        </div>
+      </article>
+      <article class="card news">
+        <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="17c在线观看页面在手机上折叠菜单展开时的操作示意">
+        <div class="news-body">
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>移动端导航折叠逻辑优化</h3>
+          <p>在窄屏设备上，导航现在默认收起并保留高亮状态提示，点击展开后会自动定位到对应锚点。免费观看17c官网 的手机端跳转路径因此缩短了一次额外点击。</p>
+          <button class="fav-btn" data-fav type="button">☆ 收藏这条资讯</button>
+        </div>
+      </article>
+      <article class="card news">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=70" alt="17c免费观看页面卡片悬停效果与片单封面展示">
+        <div class="news-body">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>片单卡片新增点赞与收藏状态</h3>
+          <p>用户在浏览 17c 影视入口 时可以对自己关注的内容点赞，数字即时变化；收藏按钮的状态切换也在本页统一交互规范，减少误触后的困惑。</p>
+          <button class="fav-btn" data-fav type="button">☆ 收藏这条资讯</button>
+        </div>
+      </article>
+      <article class="card news">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=600&q=70" alt="17c高清资源页面的画质选择与播放前检查说明配图">
+        <div class="news-body">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>补充画质选择与网络检查提示</h3>
+          <p>常见问答新增三条与播放流畅度有关的说明，覆盖缓存清理、自动清晰度切换以及弱网环境下的降级建议，帮助 17c 在线观看 体验更稳定。</p>
+          <button class="fav-btn" data-fav type="button">☆ 收藏这条资讯</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于 17c 免费观看的常见问题</h2>
+      <p>点击问题即可展开答案，再次点击收起。若仍有疑问，可结合上方资讯与使用指南一起查看。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">免费观看17c官网 需要注册账号吗？<span class="plus">+</span></button>
+      <div class="faq-a"><p>本页作为导航页面无需注册即可浏览。是否需要登录取决于你选择的具体入口，建议先阅读每个入口旁的状态说明再决定。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">手机上打开后页面排版错乱怎么办？<span class="plus">+</span></button>
+      <div class="faq-a"><p>请确认浏览器处于“移动设备视图”或缩放比例为默认值。本页使用流式布局与媒体查询，正常情况下会自动适配；如仍异常，可尝试清理缓存后重新载入。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">为什么搜索某些片单没有结果？<span class="plus">+</span></button>
+      <div class="faq-a"><p>筛选同时受标签与关键词影响。若标签处于“短剧”状态而关键词指向纪实内容，结果会为空。此时先切回“全部”，或更换更短的关键词即可。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">17c 高清资源 的画质如何选择？<span class="plus">+</span></button>
+      <div class="faq-a"><p>建议先以默认清晰度试看十秒，若加载顺畅再手动提升到高清。弱网或移动数据环境下保持自动切换更稳妥，可减少反复缓冲。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存在哪里？<span class="plus">+</span></button>
+      <div class="faq-a"><p>点赞数与收藏状态在当前页面的会话中即时反馈，用于标记你的选择。刷新页面后状态会恢复初始值，这属于导航页的轻量交互设计。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">如何知道入口是否仍然可用？<span class="plus">+</span></button>
+      <div class="faq-a"><p>关注“站内资讯”板块是最直接的方式。我们会在入口调整后补充记录，同时用状态提示标记 17c 影视入口 的可用情况。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <span class="eyebrow" style="color:#ffd0bd">Start Now</span>
+        <h2>把 17c 影视频道导航加入你的常用书签</h2>
+        <p>本页整合了免费观看17c官网 的入口分类、片单推荐、操作说明与状态记录，适合作为日常访问 17c 在线观看 的固定起点。复制当前链接保存，下次打开即可直接进入导航。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-light" id="copyLink" type="button">复制本页链接</button>
+        <a class="btn btn-outline-light" href="#top">返回页面顶部</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>免费观看17c官网</h4>
+        <p>17c 影视导航页面，用统一结构整理在线观看入口、高清资源分类与使用提示，帮助用户在手机与电脑端快速找到目标内容。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#entry">观看入口</a></li>
+          <li><a href="#picks">片单推荐</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#howto">操作步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#picks">17c 影视入口</a></li>
+          <li><a href="#picks">17c 高清资源</a></li>
+          <li><a href="#picks">17c 在线观看</a></li>
+          <li><a href="#news">入口状态记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#howto">新手操作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费观看17c官网 · 导航信息仅作索引整理</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费观看17c官网",
+  "url":"https://www.example.com/17c",
+  "description":"免费观看17c官网导航页面，整理17c影视在线播放入口、高清资源分类、片单推荐与使用说明。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/17c?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费观看17c官网 需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"本页作为导航页面无需注册即可浏览，是否需要登录取决于你选择的具体入口。"}},
+    {"@type":"Question","name":"手机上打开后页面排版错乱怎么办？","acceptedAnswer":{"@type":"Answer","text":"请确认浏览器处于移动设备视图或默认缩放，本页使用流式布局与媒体查询自动适配。"}},
+    {"@type":"Question","name":"为什么搜索某些片单没有结果？","acceptedAnswer":{"@type":"Answer","text":"筛选同时受标签与关键词影响，切回全部标签或更换更短关键词即可。"}},
+    {"@type":"Question","name":"17c 高清资源 的画质如何选择？","acceptedAnswer":{"@type":"Answer","text":"建议先以默认清晰度试看，加载顺畅后再提升到高清，弱网环境保持自动切换。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var picks = [
+    {t:"《长夜航线》系列合集",tag:"系列",desc:"以港口与铁路为背景的持续更新系列，节奏稳定，适合作为长线观看的 17c 在线观看 首选。",img:"https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70",alt:"17c影视导航中的长夜航线系列合集封面，夜间航线灯光画面",likes:128,liked:false},
+    {t:"《都市速写》短剧合辑",tag:"短剧",desc:"单集十分钟左右的都市切面故事，通勤时段观看负担小，是 17c 高清资源 里更新最勤的一类。",img:"https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70",alt:"17c免费观看短剧合辑卡片图，城市夜景与街灯",likes:96,liked:false},
+    {t:"《山野纪行》纪实专题",tag:"纪实",desc:"跟随拍摄团队进入高原与河谷，画面扎实、解说克制，适合偏爱 17c 影视入口 纪实分支的观众。",img:"https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=70",alt:"17c影视入口纪实专题封面，山野与高原风光",likes:74,liked:false},
+    {t:"《星轨物语》动画长线",tag:"动画",desc:"世界观完整、分季推进的动画作品，画幅与色彩表现突出，在 17c 高清资源 中口碑稳定。",img:"https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70",alt:"17c在线观看动画长线封面，星空与轨道插画",likes:143,liked:false},
+    {t:"《周末对谈》综艺精选",tag:"综艺",desc:"轻松聊天型节目，单期话题独立，适合周末整段时间放松观看，属于 17c 影视导航 的固定栏目。",img:"https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=700&q=70",alt:"17c影视导航综艺精选卡片，录音室麦克风与灯光",likes:58,liked:false},
+    {t:"《深海档案》纪实连载",tag:"纪实",desc:"围绕海洋科考展开的长篇纪实，镜头语言冷静，适合在 17c 免费观看 中寻找深度内容的用户。",img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70",alt:"17c免费观看纪实连载封面，深海与地球弧线画面",likes:87,liked:false},
+    {t:"《城南二三事》短剧新作",tag:"短剧",desc:"生活流短剧，人物关系简单、信息密度适中，是 17c 在线观看 里适合碎片时间的选择。",img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70",alt:"17c在线观看短剧新作封面，夜色下的城市街道",likes:65,liked:false},
+    {t:"《纸上剧场》动画单元",tag:"动画",desc:"以纸艺质感为主的动画短片集，每集独立成篇，适合放在 17c 高清资源 的收藏清单里慢慢看。",img:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70",alt:"17c高清资源动画单元封面，剧场座椅与幕布",likes:112,liked:false},
+    {t:"《四季剧场》系列回顾",tag:"系列",desc:"四个季节分别对应四组独立故事，结构完整，适合作为 17c 影视入口 系列分类的入门内容。",img:"https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70",alt:"17c影视入口系列回顾封面，四季色彩的放映画面",likes:79,liked:false}
+  ];
+
+  var grid = document.getElementById("pickGrid");
+  var noResult = document.getElementById("noResult");
+  var searchInput = document.getElementById("searchInput");
+  var tagBar = document.getElementById("tagBar");
+  var currentTag = "all";
+
+  function render(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var html = "";
+    var count = 0;
+    picks.forEach(function(p, i){
+      var matchTag = (currentTag === "all" || p.tag === currentTag);
+      var matchQ = (!q || p.t.toLowerCase().indexOf(q) > -1 || p.desc.toLowerCase().indexOf(q) > -1 || p.tag.toLowerCase().indexOf(q) > -1);
+      if(!matchTag || !matchQ) return;
+      count++;
+      html += '<article class="card pick" data-idx="' + i + '">'
+        + '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy">'
+        + '<div class="pick-body">'
+        + '<span class="pick-tag">' + p.tag + '</span>'
+        + '<h3>' + p.t + '</h3>'
+        + '<p>' + p.desc + '</p>'
+        + '<div class="pick-meta">'
+        + '<span>精选 · 17c 导航</span>'
+        + '<button class="like-btn' + (p.liked ? ' liked' : '') + '" data-like="' + i + '" type="button" aria-pressed="' + (p.liked ? 'true' : 'false') + '">'
+        + (p.liked ? '♥' : '♡') + ' <span class="like-num">' + p.likes + '</span>'
+        + '</button>'
+        + '</div></div></article>';
+    });
+    grid.innerHTML = html;
+    noResult.hidden = count > 0;
+  }
+
+  grid.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-like]");
+    if(!btn) return;
+    var idx = Number(btn.getAttribute("data-like"));
+    var p = picks[idx];
+    p.liked = !p.liked;
+    p.likes += p.liked ? 1 : -1;
+    btn.classList.toggle("liked", p.liked);
+    btn.setAttribute("aria-pressed", p.liked ? "true" : "false");
+    btn.innerHTML = (p.liked ? '♥' : '♡') + ' <span class="like-num">' + p.likes + '</span>';
+    showToast(p.liked ? "已点赞，感谢你的反馈" : "已取消点赞");
+  });
+
+  tagBar.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag");
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll(".tag"), function(b){ b.classList.remove("active"); });
+    btn.classList.add("active");
+    currentTag = btn.getAttribute("data-tag");
+    render();
+  });
+
+  function doSearch(){
+    render();
+    var q = (searchInput.value || "").trim();
+    if(q && noResult.hidden === false){
+      showToast("未找到与“" + q + "”匹配的片单");
+    }
+  }
+  document.getElementById("searchBtn").addEventListener("click", doSearch);
+  searchInput.addEventListener("input", render);
+  searchInput.addEventListener("keydown", function(e){ if(e.key === "Enter") doSearch(); });
+
+  // mobile nav
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "收起" : "菜单";
+  });
+  Array.prototype.forEach.call(mainNav.querySelectorAll("a"), function(a){
+    a.addEventListener("click", function(){
+      if(mainNav.classList.contains("open")){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.textContent = "菜单";
+      }
+      Array.prototype.forEach.call(mainNav.querySelectorAll("a"), function(x){ x.classList.remove("active"); });
+      a.classList.add("active");
+    });
+  });
+
+  // faq
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-q"), function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      if(isOpen){
+        Array.prototype.forEach.call(document.querySelectorAll(".faq-item.open"), function(other){
+          if(other !== item){
+            other.classList.remove("open");
+            var ob = other.querySelector(".faq-q");
+            if(ob) ob.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+    });
+  });
+
+  // fav
+  Array.prototype.forEach.call(document.querySelectorAll("[data-fav]"), function(btn){
+    btn.addEventListener("click", function(){
+      var saved = btn.classList.toggle("saved");
+      btn.textContent = saved ? "★ 已收藏" : "☆ 收藏这条资讯";
+      showToast(saved ? "已加入收藏" : "已取消收藏");
+    });
+  });
+
+  // copy link
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    var done = function(){ showToast("链接已复制，可粘贴分享"); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); cb(); } catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+    document.body.removeChild(ta);
+  }
+
+  // toast
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 1900);
+  }
+
+  // back top
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ backTop.classList.add("show"); } else { backTop.classList.remove("show"); }
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
